@@ -82,3 +82,4 @@ See `docs/API_DOCUMENTATION.md` for the complete endpoint list and a step-by-ste
 - **Workflow:** `main` is always working. Each task has its own `feature/…` branch and a Pull Request. See [CONTRIBUTING.md](CONTRIBUTING.md).
 - **Automatic checks:** GitHub Actions (`.github/workflows/ci.yml`) runs `npm test` on every push and Pull Request.
 - **Secrets:** `.env` is never committed. Copy `.env.example` instead.
+Source code is managed with Git and GitHub using branches and pull requests.
